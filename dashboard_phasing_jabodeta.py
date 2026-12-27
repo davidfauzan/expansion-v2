@@ -814,7 +814,7 @@ with left:
 
             opening = opened_lookup.get(
                 (
-                    region_name,
+                    map_region_name(region_name),
                     map_city_alias(admin_name)
                 )
             )
