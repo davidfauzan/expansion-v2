@@ -247,7 +247,7 @@ html body [data-testid="stNumberInput"][data-testid="stNumberInput"] button {
 
 .top-title {
     color: #FFFFFF !important;
-    font-size: 23px;
+    font-size: 35px;
     line-height: 1.2;
     font-weight: 800;
 }
