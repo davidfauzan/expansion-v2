@@ -295,7 +295,7 @@ html body [data-testid="stNumberInput"][data-testid="stNumberInput"] button {
 
 .kpi-label {
     color: #718176 !important;
-    font-size: 10px;
+    font-size: 15px;
     font-weight: 700;
 }
 
@@ -309,7 +309,7 @@ html body [data-testid="stNumberInput"][data-testid="stNumberInput"] button {
 
 .kpi-foot {
     color: #718176 !important;
-    font-size: 11px;
+    font-size: 15px;
     line-height: 1.5;
 }
 
