@@ -90,7 +90,7 @@ h1, h2, h3, h4, p, label,
     color: #263D31 !important;
 }
 
-[data-testid="stWidgetLabel"] p {
+[data-testid="stWidgetLabel"] h1 {
     font-weight: 650 !important;
     font-size: 0.85rem !important;
     margin-bottom: 0.2rem !important;
