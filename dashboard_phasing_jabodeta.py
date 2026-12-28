@@ -663,13 +663,13 @@ kpi_items = [
         "OMSET BULAN INI" if unit == "Revenue (Rp)" else "VOLUME BULAN INI",
         monthly_display,
         unit_note or selected_month.strftime("%B %Y"),
-        ("#EDF6CF", "#DCEBA6"),
+        ("#DDEFE3", "#C5E3D0"),
     ),
     (
         "KUMULATIF",
         cumulative_display,
         unit_note or "sejak May 2027",
-        ("#FBF0CC", "#F2E0A0"),
+        ("#DDEFE3", "#C5E3D0"),
     ),
 ]
 
